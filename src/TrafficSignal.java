@@ -1,0 +1,28 @@
+//7.Traffic Signal Assistant
+import java.util.Scanner;
+    public class TrafficSignal {
+        public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+
+            System.out.print("Enter Signal Color (Red/Yellow/Green): ");
+            String color = sc.nextLine();
+
+            switch (color.toLowerCase()) {
+                case "red":
+                    System.out.println("Stop");
+                    break;
+
+                case "yellow":
+                    System.out.println("Ready");
+                    break;
+
+                case "green":
+                    System.out.println("Go");
+                    break;
+
+                default:
+                    System.out.println("Invalid Signal");
+            }
+        }
+    }
+
